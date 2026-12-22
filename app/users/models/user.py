@@ -1,0 +1,8 @@
+from sqlalchemy import Column,Integer,String
+from app.database.connection import Base
+class User(Base):
+    __tablename__ = "users"
+    id = Column(Integer, primary_key=True, index=True)
+    name = Column(String(20), nullable=False)
+    email = Column(String(40),unique=True,nullable=False, index=True )
+    password = Column(String(100),nullable=False, index=True)
