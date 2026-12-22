@@ -9,7 +9,7 @@ Base.metadata.create_all(bind=engine)
 
 
 app = FastAPI(
-    title="Fastapi",description="Anthentication and authorization project"
+    title="Authentication System",description="Authentication System"
 )
 
 app.include_router(user_router)
